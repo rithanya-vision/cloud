@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rithanya | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    header { padding: 60px 20px; text-align: center; background: linear-gradient(135deg,#2563eb,#9333ea); }
+    header h1 { font-size: 2.5rem; }
+    header p { margin-top: 10px; font-size: 1.1rem; }
+    nav { display: flex; justify-content: center; gap: 20px; padding: 15px; background: #020617; position: sticky; top: 0; }
+    nav a { color: #c7d2fe; text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+    section { padding: 60px 10%; }
+    h2 { font-size: 1.8rem; margin-bottom: 20px; color: #a5b4fc; }
+    .card { background: #020617; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+    ul { list-style: none; }
+    ul li { margin-bottom: 10px; }
+    .skills span { display: inline-block; background: #1e293b; padding: 8px 14px; border-radius: 20px; margin: 6px; font-size: 0.85rem; }
+    footer { text-align: center; padding: 30px; background: #020617; font-size: 0.85rem; }
+    a.link { color: #818cf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Rithanya Janarthanan Sharmila Devi</h1>
+  <p>AI & Data Science Student | Python Developer</p>
+  <p>
+    <a class="link" href="mailto:rithanya.vision@gmail.com">Email</a> ·
+    <a class="link" href="https://www.linkedin.com/in/rithanya-j-s-7a0866329" target="_blank">LinkedIn</a>
+  </p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#achievements">Achievements</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am an Artificial Intelligence and Data Science undergraduate with strong foundations in Python, data analysis, and problem-solving. I enjoy building intelligent systems and continuously improving my coding skills through competitive platforms.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="card skills">
+    <span>Python</span><span>C</span><span>C++</span><span>Java</span><span>UiPath</span>
+    <span>Pandas</span><span>NumPy</span><span>Matplotlib</span>
+    <span>Jupyter Notebook</span><span>Google Colab</span><span>VS Code</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>AI-Based Book & Drink Recommendation</h3>
+    <p>Built an AI-driven recommendation system using Python and Weaviate to suggest books and drinks based on genre preferences.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Internship Experience</h2>
+  <div class="card">
+    <ul>
+      <li>YAR Tech – Intern</li>
+      <li>AIM Japan – Intern</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <p><strong>B.Tech – Artificial Intelligence & Data Science</strong><br>
+      St. Joseph’s Institute of Technology, Chennai<br>
+      CGPA: 7.63</p>
+    <br>
+    <p>Indian School Bousher, Muscat, Oman</p>
+  </div>
+</section>
+
+<section id="achievements">
+  <h2>Achievements & Activities</h2>
+  <div class="card">
+    <ul>
+      <li>1500+ problems solved on SkillRack</li>
+      <li>50-day LeetCode streak</li>
+      <li>ACM-Virtual CSI Hackathon – 2nd Place</li>
+      <li>Turing Test Hackathon – 3rd Place</li>
+      <li>Member: IEI, NSS, Cloud Computing & Quiz Club</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  © 2026 Rithanya | Portfolio Website
+</footer>
+
+<script>
+  // simple smooth scroll
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
